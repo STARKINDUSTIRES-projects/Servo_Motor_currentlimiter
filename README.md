@@ -8,6 +8,40 @@ The project is a migration of an Arduino-based servo current limiting system to 
 
 The system continuously monitors the current consumption of the servo motors and prevents further commanded movement when the current exceeds the configured threshold.
 
+## 📁 Arduino Reference Code
+
+The original Arduino `.ino` file has also been included in this repository for reference.
+
+This project was initially developed using Arduino and later migrated to the STM32F411CEU6 BlackPill platform using custom-developed C++ libraries for the INA226 current sensor and servo motor control.
+
+The Arduino reference code is provided to help users:
+
+- Understand the original implementation.
+- Compare Arduino and STM32 firmware.
+- Understand the migration process.
+- Learn the current monitoring and overload protection logic.
+- Develop similar embedded systems.
+
+## 🔄 Project Development Stages
+
+### Stage 1 – Arduino Implementation
+- INA226 current sensor interfacing.
+- Servo motor control.
+- Current limit monitoring.
+- Overload detection.
+- Smooth servo movement.
+
+### Stage 2 – STM32 Implementation
+- Migration to STM32F411CEU6 BlackPill.
+- Custom INA226 C++ library development.
+- Custom Servo C++ library development.
+- Hardware timer-based PWM generation.
+- I2C communication using STM32 HAL.
+- UART serial communication.
+- Non-blocking servo movement using `HAL_GetTick()`.
+
+The original Arduino implementation serves as a reference for the STM32 firmware development.
+
 ## 🚀 Key Features
 
 - Custom-developed INA226 current sensor library.
